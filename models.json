@@ -1,6 +1,6 @@
 {
   "schema": "honeybadger-models/v1",
-  "updated_at": "2026-12-01",
+  "updated_at": "2026-12-02",
   "models": [
     {
       "id": "MiniMax-M2",
@@ -265,23 +265,6 @@
       ]
     },
     {
-      "id": "chatgpt-image-latest",
-      "name": "chatgpt-image-latest",
-      "kind": "image",
-      "channel": "openai",
-      "capabilities": {
-        "vision": true,
-        "tools": false
-      },
-      "price": {
-        "currency": "USD",
-        "unit": "per_million_tokens",
-        "input": 5,
-        "output": 10,
-        "cache_read": 1.25
-      }
-    },
-    {
       "id": "claude-fable-5",
       "name": "Claude Fable 5",
       "kind": "chat",
@@ -400,10 +383,7 @@
         "output": 5,
         "cache_read": 0.1,
         "cache_write": 1.25
-      },
-      "aliases": [
-        "claude-haiku-4-5-20251001"
-      ]
+      }
     },
     {
       "id": "claude-haiku-5-5",
@@ -1868,7 +1848,7 @@
         }
       },
       "limit": {
-        "context": 204800,
+        "context": 202752,
         "output": 131072
       },
       "price": {
@@ -1893,7 +1873,7 @@
         }
       },
       "limit": {
-        "context": 128000,
+        "context": 131072,
         "output": 32768
       },
       "price": {
@@ -1918,7 +1898,7 @@
         }
       },
       "limit": {
-        "context": 128000,
+        "context": 131072,
         "output": 32768
       },
       "price": {
@@ -1943,7 +1923,7 @@
         }
       },
       "limit": {
-        "context": 204800,
+        "context": 202752,
         "output": 131072
       },
       "price": {
@@ -1968,7 +1948,7 @@
         }
       },
       "limit": {
-        "context": 200000,
+        "context": 202752,
         "output": 131072
       },
       "price": {
@@ -1993,7 +1973,7 @@
         }
       },
       "limit": {
-        "context": 200000,
+        "context": 202752,
         "output": 131072
       },
       "price": {
@@ -2018,7 +1998,7 @@
         }
       },
       "limit": {
-        "context": 204800,
+        "context": 202752,
         "output": 131072
       },
       "price": {
@@ -2043,7 +2023,7 @@
         }
       },
       "limit": {
-        "context": 200000,
+        "context": 202752,
         "output": 131072
       },
       "price": {
@@ -2068,7 +2048,7 @@
         }
       },
       "limit": {
-        "context": 200000,
+        "context": 202752,
         "output": 131072
       },
       "price": {
@@ -2230,6 +2210,36 @@
       }
     },
     {
+      "id": "glm-5.4",
+      "name": "GLM-5.4",
+      "kind": "chat",
+      "channel": "zhipuai",
+      "capabilities": {
+        "vision": true,
+        "tools": true,
+        "reasoning": {
+          "supported": true,
+          "efforts": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 131072
+      },
+      "price": {
+        "currency": "USD",
+        "unit": "per_million_tokens",
+        "input": 1.4,
+        "output": 4.4,
+        "cache_read": 0.26,
+        "cache_write": 0
+      }
+    },
+    {
       "id": "glm-5v-turbo",
       "name": "GLM-5V-Turbo",
       "kind": "chat",
@@ -2242,7 +2252,7 @@
         }
       },
       "limit": {
-        "context": 200000,
+        "context": 202752,
         "output": 131072
       },
       "price": {
@@ -3329,33 +3339,6 @@
         "output": 75,
         "cache_read": 1.25,
         "cache_write": 15.625
-      }
-    },
-    {
-      "id": "gpt-image-1-mini",
-      "name": "gpt-image-1-mini",
-      "kind": "image",
-      "channel": "openai",
-      "capabilities": {
-        "vision": true,
-        "tools": false
-      }
-    },
-    {
-      "id": "gpt-image-1.5",
-      "name": "gpt-image-1.5",
-      "kind": "image",
-      "channel": "openai",
-      "capabilities": {
-        "vision": true,
-        "tools": false
-      },
-      "price": {
-        "currency": "USD",
-        "unit": "per_million_tokens",
-        "input": 5,
-        "output": 10,
-        "cache_read": 1.25
       }
     },
     {
