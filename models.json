@@ -1,6 +1,6 @@
 {
   "schema": "honeybadger-models/v1",
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-04",
   "models": [
     {
       "id": "MiniMax-M2",
@@ -250,7 +250,7 @@
       },
       "limit": {
         "context": 1000000,
-        "output": 512000
+        "output": 524288
       },
       "price": {
         "currency": "USD",
@@ -262,6 +262,40 @@
       },
       "aliases": [
         "minimax/MiniMax-M3.1-Flash-Preview"
+      ]
+    },
+    {
+      "id": "MiniMax-M4",
+      "name": "MiniMax-M4",
+      "kind": "chat",
+      "channel": "minimax",
+      "capabilities": {
+        "vision": true,
+        "tools": true,
+        "reasoning": {
+          "supported": true,
+          "efforts": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 262144
+      },
+      "price": {
+        "currency": "USD",
+        "unit": "per_million_tokens",
+        "input": 0.8,
+        "output": 3.1,
+        "cache_read": 0.05
+      },
+      "aliases": [
+        "minimax/MiniMax-M4"
       ]
     },
     {
