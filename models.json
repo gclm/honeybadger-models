@@ -1,6 +1,6 @@
 {
   "schema": "honeybadger-models/v1",
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05",
   "models": [
     {
       "id": "MiniMax-M2",
@@ -479,10 +479,7 @@
         "output": 25,
         "cache_read": 0.5,
         "cache_write": 6.25
-      },
-      "aliases": [
-        "claude-opus-4-5-20251101"
-      ]
+      }
     },
     {
       "id": "claude-opus-4-6",
@@ -4718,6 +4715,36 @@
         "input": 0.15,
         "output": 0.47,
         "cache_read": 0.016
+      }
+    },
+    {
+      "id": "qwen4-35b-a3b",
+      "name": "Qwen4 35B-A3B",
+      "kind": "chat",
+      "channel": "alibaba",
+      "capabilities": {
+        "vision": true,
+        "tools": true,
+        "reasoning": {
+          "supported": true,
+          "efforts": [
+            "low",
+            "high",
+            "xhigh"
+          ]
+        }
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 262144
+      },
+      "price": {
+        "currency": "USD",
+        "unit": "per_million_tokens",
+        "input": 0.06,
+        "output": 0.36,
+        "cache_read": 0.003,
+        "cache_write": 0.075
       }
     },
     {
