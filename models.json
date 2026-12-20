@@ -1,6 +1,6 @@
 {
   "schema": "honeybadger-models/v1",
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-20",
   "models": [
     {
       "id": "MiniMax-M2",
@@ -1050,9 +1050,9 @@
       "price": {
         "currency": "USD",
         "unit": "per_million_tokens",
-        "input": 0.75,
-        "output": 3.75,
-        "cache_read": 0.075
+        "input": 1.5,
+        "output": 7.5,
+        "cache_read": 0.15
       }
     },
     {
@@ -1196,7 +1196,7 @@
       "channel": "google",
       "capabilities": {
         "vision": true,
-        "tools": true,
+        "tools": false,
         "reasoning": {
           "supported": true,
           "efforts": [
@@ -1252,10 +1252,7 @@
       "channel": "google",
       "capabilities": {
         "vision": false,
-        "tools": false,
-        "reasoning": {
-          "supported": true
-        }
+        "tools": false
       },
       "limit": {
         "context": 8192,
@@ -1431,9 +1428,9 @@
       "price": {
         "currency": "USD",
         "unit": "per_million_tokens",
-        "input": 0.75,
-        "output": 3.75,
-        "cache_read": 0.075
+        "input": 1.5,
+        "output": 7.5,
+        "cache_read": 0.15
       }
     },
     {
@@ -1460,9 +1457,9 @@
       "price": {
         "currency": "USD",
         "unit": "per_million_tokens",
-        "input": 0.75,
-        "output": 3.75,
-        "cache_read": 0.075
+        "input": 1.5,
+        "output": 7.5,
+        "cache_read": 0.15
       }
     },
     {
@@ -1489,9 +1486,9 @@
       "price": {
         "currency": "USD",
         "unit": "per_million_tokens",
-        "input": 0.75,
-        "output": 3.75,
-        "cache_read": 0.075
+        "input": 1.5,
+        "output": 7.5,
+        "cache_read": 0.15
       }
     },
     {
@@ -1676,9 +1673,9 @@
       "price": {
         "currency": "USD",
         "unit": "per_million_tokens",
-        "input": 0.75,
-        "output": 3.75,
-        "cache_read": 0.075
+        "input": 1.5,
+        "output": 7.5,
+        "cache_read": 0.15
       }
     },
     {
@@ -4846,7 +4843,10 @@
         "input": 0.10461,
         "output": 0.31384,
         "cache_read": 0.02092
-      }
+      },
+      "aliases": [
+        "step-3.5-flash-2603"
+      ]
     },
     {
       "id": "step-3.7-flash",
