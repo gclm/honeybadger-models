@@ -1,6 +1,6 @@
 {
   "schema": "honeybadger-models/v1",
-  "updated_at": "2026-12-24",
+  "updated_at": "2026-12-25",
   "models": [
     {
       "id": "MiniMax-M2",
@@ -516,7 +516,10 @@
         "output": 25,
         "cache_read": 0.5,
         "cache_write": 6.25
-      }
+      },
+      "aliases": [
+        "claude-opus-4-5-20251101"
+      ]
     },
     {
       "id": "claude-opus-4-6",
@@ -1600,7 +1603,7 @@
       },
       "limit": {
         "context": 1048576,
-        "output": 32768
+        "output": 65536
       },
       "price": {
         "currency": "USD",
